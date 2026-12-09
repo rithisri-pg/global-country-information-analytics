@@ -57,6 +57,9 @@ Visualisations:
 3. Average Population by Region
 
 An interactive Region filter allows users to explore the visualisations by region.
+## Databricks Dashboard
+
+[View Global Country Information Analytics Dashboard](https://dbc-13ba32be-3cc3.cloud.databricks.com/dashboardsv3/01f1f18587ba14079e3f15e051dd1f2c/published?o=7474647964558137)
 
 ## Project Learning Outcomes
 
